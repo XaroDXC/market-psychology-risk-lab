@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-psychology-risk-lab"
+version = "1.0.0"
+description = "Zero-dependency synthetic market psychology, two-bucket Decimal risk sizing, immutable forward-veto, and 9-gate live safety lab."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Daniel Arnaut"}
+]
+dependencies = []
+
+[project.scripts]
+risklab = "risklab.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

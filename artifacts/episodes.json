@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "synthetic": true,
+  "generator_seed": 20260417,
+  "preregistration_sha256": "454b14d758bead0a8b73e35d865fda424446ea1326fbab769d2bc2013f497785",
+  "episodes": [
+    {
+      "id": "crowd_panic_news_lag",
+      "title": "Crowd Panic Capitulation vs Lagging Headlines",
+      "regime": "crowd_panic_reversion",
+      "synthetic": true,
+      "window_bars": {
+        "start": 47,
+        "end": 76
+      },
+      "move_origin": {
+        "bar_index": 54,
+        "ts": "2021-03-19T16:00:00Z",
+        "close": "85.68",
+        "crowd_positioning": "-2.2471"
+      },
+      "headline_event": {
+        "bar_index": 57,
+        "headline_ts": "2021-03-24T16:00:00Z",
+        "news_lag_bars": 3,
+        "headline_text": "Synthetic wire: panic narrative spikes days after capitulation low already printed",
+        "close_at_headline": "88.40"
+      },
+      "risk_first_sizing_trace": {
+        "equity": "100000.00",
+        "risk_budget": "1000.00",
+        "entry_price": "85.68",
+        "stop_price": "81.40",
+        "units_round_down": "221.98",
+        "worst_case_loss_at_stop": "1000.00",
+        "loss_within_budget": true
+      },
+      "dataset_news_lag_summary": {
+        "synthetic": true,
+        "headline_events": 13,
+        "strictly_lagging_events": 13,
+        "lag_rate_pct": 100.0,
+        "min_lag_bars": 2,
+        "median_lag_bars": 3,
+        "max_lag_bars": 5
+      },
+      "series": [
+        {
+          "bar_index": 47,
+          "ts": "2021-03-10T16:00:00Z",
+          "close": "94.30",
+          "crowd_positioning": "-1.1106",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 49,
+          "ts": "2021-03-12T16:00:00Z",
+          "close": "92.64",
+          "crowd_positioning": "-1.5298",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 51,
+          "ts": "2021-03-16T16:00:00Z",
+          "close": "89.77",
+          "crowd_positioning": "-1.9652",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 53,
+          "ts": "2021-03-18T16:00:00Z",
+          "close": "86.75",
+          "crowd_positioning": "-2.0893",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 55,
+          "ts": "2021-03-22T16:00:00Z",
+          "close": "86.54",
+          "crowd_positioning": "-2.2404",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 57,
+          "ts": "2021-03-24T16:00:00Z",
+          "close": "88.40",
+          "crowd_positioning": "-2.0707",
+          "headline_ts": "2021-03-24T16:00:00Z",
+          "news_lag_bars": 3
+        },
+        {
+          "bar_index": 59,
+          "ts": "2021-03-26T16:00:00Z",
+          "close": "89.28",
+          "crowd_positioning": "-1.8669",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 61,
+          "ts": "2021-03-30T16:00:00Z",
+          "close": "91.45",
+          "crowd_positioning": "-1.9063",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 63,
+          "ts": "2021-04-01T16:00:00Z",
+          "close": "92.52",
+          "crowd_positioning": "-1.6057",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 65,
+          "ts": "2021-04-05T16:00:00Z",
+          "close": "93.87",
+          "crowd_positioning": "-1.2952",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 67,
+          "ts": "2021-04-07T16:00:00Z",
+          "close": "95.52",
+          "crowd_positioning": "-1.2660",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 69,
+          "ts": "2021-04-09T16:00:00Z",
+          "close": "96.77",
+          "crowd_positioning": "-1.1221",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 71,
+          "ts": "2021-04-13T16:00:00Z",
+          "close": "99.80",
+          "crowd_positioning": "-1.0131",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 73,
+          "ts": "2021-04-15T16:00:00Z",
+          "close": "99.11",
+          "crowd_positioning": "-0.8658",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        },
+        {
+          "bar_index": 75,
+          "ts": "2021-04-19T16:00:00Z",
+          "close": "97.99",
+          "crowd_positioning": "-0.9428",
+          "headline_ts": null,
+          "news_lag_bars": 0
+        }
+      ],
+      "takeaway": "Synthetic capitulation bottomed and started reverting before the mainstream panic headline arrived three bars later. Positioning and hard Decimal risk sizing act on observable market stress rather than lagging narratives."
+    },
+    {
+      "id": "contrarian_regime_break_failure",
+      "title": "Contrarian Fade Steamrolled by Structural Breakout (Kill-Switch Save)",
+      "regime": "structural_breakout_trend",
+      "split": "locked_oos",
+      "synthetic": true,
+      "window_bars": {
+        "start": 790,
+        "end": 905
+      },
+      "price_move": {
+        "start_ts": "2024-01-15T16:00:00Z",
+        "start_close": "126.36",
+        "end_ts": "2024-06-24T16:00:00Z",
+        "end_close": "247.07",
+        "price_change_pct": "95.53",
+        "max_crowd_positioning": "2.6983"
+      },
+      "comparison": {
+        "unprotected_contrarian_return_pct": "-16.96",
+        "unprotected_contrarian_max_dd_pct": "18.31",
+        "governed_contrarian_return_pct": "-7.03",
+        "governed_contrarian_max_dd_pct": "8.16",
+        "kill_switch_tripped": true,
+        "kill_switch_trip_bar": 832,
+        "kill_switch_trip_ts": "2024-03-13T16:00:00Z",
+        "trend_follower_return_pct": "22.28"
+      },
+      "series": [
+        {
+          "bar_index": 790,
+          "ts": "2024-01-15T16:00:00Z",
+          "close": "126.36",
+          "crowd_positioning": "1.1000",
+          "governed_contrarian_equity": "138380.63",
+          "unprotected_contrarian_equity": "138380.63",
+          "trend_follower_equity": "163648.05"
+        },
+        {
+          "bar_index": 796,
+          "ts": "2024-01-23T16:00:00Z",
+          "close": "134.28",
+          "crowd_positioning": "2.2050",
+          "governed_contrarian_equity": "137717.44",
+          "unprotected_contrarian_equity": "137717.44",
+          "trend_follower_equity": "163648.05"
+        },
+        {
+          "bar_index": 802,
+          "ts": "2024-01-31T16:00:00Z",
+          "close": "140.67",
+          "crowd_positioning": "2.4534",
+          "governed_contrarian_equity": "135864.98",
+          "unprotected_contrarian_equity": "135864.98",
+          "trend_follower_equity": "164306.39"
+        },
+        {
+          "bar_index": 808,
+          "ts": "2024-02-08T16:00:00Z",
+          "close": "143.46",
+          "crowd_positioning": "2.1952",
+          "governed_contrarian_equity": "134725.38",
+          "unprotected_contrarian_equity": "134725.38",
+          "trend_follower_equity": "165342.06"
+        },
+        {
+          "bar_index": 814,
+          "ts": "2024-02-16T16:00:00Z",
+          "close": "147.57",
+          "crowd_positioning": "2.4943",
+          "governed_contrarian_equity": "133620.97",
+          "unprotected_contrarian_equity": "133620.97",
+          "trend_follower_equity": "166867.74"
+        },
+        {
+          "bar_index": 820,
+          "ts": "2024-02-26T16:00:00Z",
+          "close": "151.48",
+          "crowd_positioning": "2.4321",
+          "governed_contrarian_equity": "133019.40",
+          "unprotected_contrarian_equity": "133019.40",
+          "trend_follower_equity": "166003.68"
+        },
+        {
+          "bar_index": 826,
+          "ts": "2024-03-05T16:00:00Z",
+          "close": "155.98",
+          "crowd_positioning": "2.3015",
+          "governed_contrarian_equity": "131820.07",
+          "unprotected_contrarian_equity": "131820.07",
+          "trend_follower_equity": "167609.51"
+        },
+        {
+          "bar_index": 832,
+          "ts": "2024-03-13T16:00:00Z",
+          "close": "167.43",
+          "crowd_positioning": "2.4127",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "128710.64",
+          "trend_follower_equity": "171695.44"
+        },
+        {
+          "bar_index": 838,
+          "ts": "2024-03-21T16:00:00Z",
+          "close": "169.73",
+          "crowd_positioning": "2.4146",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "128263.92",
+          "trend_follower_equity": "172516.19"
+        },
+        {
+          "bar_index": 844,
+          "ts": "2024-03-29T16:00:00Z",
+          "close": "171.29",
+          "crowd_positioning": "2.0514",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "127736.44",
+          "trend_follower_equity": "173072.88"
+        },
+        {
+          "bar_index": 850,
+          "ts": "2024-04-08T16:00:00Z",
+          "close": "179.28",
+          "crowd_positioning": "2.5771",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "126515.64",
+          "trend_follower_equity": "175924.11"
+        },
+        {
+          "bar_index": 856,
+          "ts": "2024-04-16T16:00:00Z",
+          "close": "183.12",
+          "crowd_positioning": "2.5787",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "125104.56",
+          "trend_follower_equity": "177294.42"
+        },
+        {
+          "bar_index": 862,
+          "ts": "2024-04-24T16:00:00Z",
+          "close": "188.94",
+          "crowd_positioning": "2.2316",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "123516.41",
+          "trend_follower_equity": "179371.28"
+        },
+        {
+          "bar_index": 868,
+          "ts": "2024-05-02T16:00:00Z",
+          "close": "201.52",
+          "crowd_positioning": "2.5139",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "121239.48",
+          "trend_follower_equity": "183860.46"
+        },
+        {
+          "bar_index": 874,
+          "ts": "2024-05-10T16:00:00Z",
+          "close": "208.01",
+          "crowd_positioning": "2.4907",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "120005.72",
+          "trend_follower_equity": "186176.41"
+        },
+        {
+          "bar_index": 880,
+          "ts": "2024-05-20T16:00:00Z",
+          "close": "216.44",
+          "crowd_positioning": "2.1940",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "118805.67",
+          "trend_follower_equity": "189184.66"
+        },
+        {
+          "bar_index": 886,
+          "ts": "2024-05-28T16:00:00Z",
+          "close": "230.30",
+          "crowd_positioning": "2.4903",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "117617.64",
+          "trend_follower_equity": "194130.60"
+        },
+        {
+          "bar_index": 892,
+          "ts": "2024-06-05T16:00:00Z",
+          "close": "236.96",
+          "crowd_positioning": "2.3870",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "116441.53",
+          "trend_follower_equity": "196507.22"
+        },
+        {
+          "bar_index": 898,
+          "ts": "2024-06-13T16:00:00Z",
+          "close": "244.08",
+          "crowd_positioning": "2.1440",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "116303.55",
+          "trend_follower_equity": "199047.99"
+        },
+        {
+          "bar_index": 904,
+          "ts": "2024-06-21T16:00:00Z",
+          "close": "249.80",
+          "crowd_positioning": "2.5395",
+          "governed_contrarian_equity": "128648.41",
+          "unprotected_contrarian_equity": "114425.57",
+          "trend_follower_equity": "201089.17"
+        }
+      ],
+      "takeaway": "During a structural breakout, crowd positioning stays crowded while price keeps squeezing higher. Hard Decimal stop sizing plus a persistent drawdown kill-switch halts new entries across restarts and caps losses when the contrarian thesis breaks."
+    },
+    {
+      "id": "dual_model_correlated_trap",
+      "title": "Dual-Model Agreement Still Fails on Correlated Errors",
+      "regime": "evaluation_governance",
+      "synthetic": true,
+      "cases": [
+        {
+          "stage": "caught_by_plain_code_invariant",
+          "result": {
+            "case_id": "correlated_inverted_stop_caught",
+            "models_agree": true,
+            "invariant_violations": [
+              {
+                "code": "INVERTED_STOP_LONG",
+                "message": "LONG stop 104.50 must be strictly below entry 100.00"
+              }
+            ],
+            "decision": "REJECT_INVARIANT",
+            "ground_truth_valid": false,
+            "correlated_error_caught_by_invariant": true,
+            "correlated_error_missed_by_all_checks": false,
+            "summary": "Both models agreed, and both were wrong; plain-code invariant guard failed closed (INVERTED_STOP_LONG).",
+            "synthetic": true
+          },
+          "lesson": "Both AI readers agreed on an inverted LONG stop above entry. Dual voting passed; deterministic plain-code geometry failed closed."
+        },
+        {
+          "stage": "escaped_agreement_and_numeric_invariants",
+          "result": {
+            "case_id": "dual_model_correlated_semantic_trap",
+            "models_agree": true,
+            "invariant_violations": [],
+            "decision": "ACCEPT",
+            "ground_truth_valid": false,
+            "correlated_error_caught_by_invariant": false,
+            "correlated_error_missed_by_all_checks": true,
+            "summary": "Correlated semantic error: both models agreed with syntactically valid numbers on a negated or recap note; escaped agreement and numeric invariants.",
+            "synthetic": true
+          },
+          "lesson": "Both AI readers misread a negated post-move recap as an active SHORT with syntactically valid numbers. Only labeled holdout testing and explicit intent classification expose correlated semantic errors."
+        }
+      ],
+      "benchmark_counts": {
+        "total_cases": 5,
+        "accepted": 2,
+        "rejected_disagreement": 1,
+        "rejected_invariant": 2,
+        "correlated_caught_by_invariant": 2,
+        "correlated_missed_by_all_checks": 1
+      },
+      "takeaway": "Two models agreeing is a filter, not proof of correctness. Plain-code invariants catch correlated numeric bugs, while labeled holdout suites and hard risk caps contain correlated semantic errors."
+    }
+  ]
+}
